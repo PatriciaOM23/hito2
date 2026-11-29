@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bswrmtppnk0vh"]
+
+[ext_resource type="Script" uid="uid://dij8vthyom0ce" path="res://scripts/menu.gd" id="1_vdanu"]
+[ext_resource type="Texture2D" uid="uid://cr7k153q2kh6i" path="res://assets/Background/Brown.png" id="2_2owot"]
+[ext_resource type="AudioStream" uid="uid://cfqsc1lmtdljy" path="res://assets/Audio/726008__fuzzytuesday__mass-effect-inspired-menu-music.wav" id="2_d7r87"]
+
+[node name="Menu" type="Control" unique_id=690776893]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vdanu")
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=584765529]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 650.0
+texture = ExtResource("2_2owot")
+stretch_mode = 1
+
+[node name="Centro" type="CenterContainer" parent="." unique_id=1815402052]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Caja" type="VBoxContainer" parent="Centro" unique_id=560868346]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Centro/Caja" unique_id=352100414]
+layout_mode = 2
+text = "EL COME FRUTAS"
+
+[node name="BotonJugar" type="Button" parent="Centro/Caja" unique_id=403353206]
+layout_mode = 2
+text = "Jugar"
+
+[node name="Label" type="Label" parent="." unique_id=1427942970]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 344.0
+offset_right = 938.0
+offset_bottom = 445.0
+text = "
+Objetivo: Recoger todas las frutas.
+Cuidado con los moluscos hacen daño.
+"
+
+[node name="MusicaMenu" type="AudioStreamPlayer2D" parent="." unique_id=705306369]
+stream = ExtResource("2_d7r87")
+volume_db = -4.044
+
+[connection signal="pressed" from="Centro/Caja/BotonJugar" to="." method="_on_boton_jugar_pressed"]

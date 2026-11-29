@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bsk82yuop0qn6"]
+
+[ext_resource type="Texture2D" uid="uid://rmif3nm0behm" path="res://assets/Terrain (16x16).png" id="1_b5bdj"]
+
+[sub_resource type="GDScript" id="GDScript_uf0fd"]
+script/source = "extends StaticBody2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1l66o"]
+size = Vector2(49, 6)
+
+[node name="Plataforma" type="StaticBody2D" unique_id=768104163]
+script = SubResource("GDScript_uf0fd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=911936878]
+position = Vector2(192.5, 537)
+texture = ExtResource("1_b5bdj")
+region_enabled = true
+region_rect = Rect2(272.35803, 16.304092, 47.41864, 4.4224644)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1744186613]
+position = Vector2(193, 537)
+shape = SubResource("RectangleShape2D_1l66o")

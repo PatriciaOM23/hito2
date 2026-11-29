@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b7jcs3jlrpg5d"]
+
+[ext_resource type="Script" uid="uid://cx8effhkuokgj" path="res://scripts/fresa.gd" id="1_n4uii"]
+[ext_resource type="Texture2D" uid="uid://mjs1j2cwlnwe" path="res://assets/Fruits/Strawberry.png" id="2_k8626"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pvee6"]
+radius = 5.0990195
+
+[node name="Fresa" type="Area2D" unique_id=134433405]
+script = ExtResource("1_n4uii")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=647839889]
+position = Vector2(83, 582)
+texture = ExtResource("2_k8626")
+region_enabled = true
+region_rect = Rect2(10.488518, 7.310007, 12.022354, 16.648138)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1491625194]
+position = Vector2(83, 583)
+shape = SubResource("CircleShape2D_pvee6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
