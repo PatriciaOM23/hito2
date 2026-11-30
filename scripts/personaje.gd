@@ -55,7 +55,6 @@ func _physics_process(delta: float) -> void:
 
 	if en_suelo:
 		if direccion != 0:
-			reproductor_pasos.pitch_scale = 1.3
 			if not reproductor_pasos.playing:
 				reproductor_pasos.play()
 		elif reproductor_pasos.playing:
