@@ -84,6 +84,7 @@ func recibir_danio(danio: int) -> void:
 			sprite.visible = false
 			reproductor_muerte.play()
 			await reproductor_muerte.finished
+			get_tree().change_scene_to_file("res://escenas/final.tscn")
 			queue_free()
 		else:
 			reproductor_danio.play()
