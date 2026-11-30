@@ -19,6 +19,10 @@ func _on_fresa_recogida() -> void:
 func _on_personaje_vidas_cambiadas(vidas_actuales: int) -> void:
 	vidas_mostradas = vidas_actuales
 	actualizar_marcador()
+	if vidas_actuales == 0:
+		get_tree().change_scene_to_file("res://escenas/final.tscn")
+
+		
 
 func actualizar_marcador() -> void:
 	marcador.text = "Frutas: " + str(frutas) + " | Vidas: " + str(vidas_mostradas)

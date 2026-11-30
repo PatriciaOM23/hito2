@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://coc0a53dm53u2"]
 
+[ext_resource type="Script" uid="uid://bb5jd4445380n" path="res://scripts/final.gd" id="1_g4lbf"]
 [ext_resource type="Texture2D" uid="uid://cr7k153q2kh6i" path="res://assets/Background/Brown.png" id="2_mdp6g"]
 
 [node name="Final" type="Control" unique_id=690776893]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_g4lbf")
 
 [node name="Fondo" type="TextureRect" parent="." unique_id=1142472881]
 layout_mode = 0
@@ -42,3 +44,13 @@ offset_right = 717.0
 offset_bottom = 325.0
 text = "	
 FIN"
+
+[node name="BotonReintentar" type="Button" parent="." unique_id=1393263490]
+layout_mode = 0
+offset_left = 528.0
+offset_top = 354.0
+offset_right = 628.0
+offset_bottom = 410.0
+text = "Reintentar"
+
+[connection signal="pressed" from="BotonReintentar" to="." method="_on_boton_reintentar_pressed"]

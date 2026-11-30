@@ -515,7 +515,7 @@ stream = ExtResource("21_ax6j8")
 volume_db = -10.267
 
 [node name="Plataforma3" parent="." unique_id=1344916418 instance=ExtResource("10_6nwa0")]
-position = Vector2(658, -83)
+position = Vector2(673, -71)
 
 [node name="Montania4" type="StaticBody2D" parent="." unique_id=1717721097]
 
@@ -849,6 +849,9 @@ position = Vector2(763, -377)
 
 [node name="Plataforma17" parent="." unique_id=1726477791 instance=ExtResource("10_6nwa0")]
 position = Vector2(767, -488)
+
+[node name="Plataforma18" parent="." unique_id=644482633 instance=ExtResource("10_6nwa0")]
+position = Vector2(580, -2)
 
 [connection signal="vidas_cambiadas" from="Personaje" to="." method="_on_personaje_vidas_cambiadas"]
 [connection signal="body_entered" from="FrutaFinal" to="FrutaFinal" method="_on_body_entered"]
