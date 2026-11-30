@@ -20,9 +20,7 @@ var muriendo = false
 func _physics_process(delta: float) -> void:
 	if muriendo:
 		return
-
-
-
+		
 	if not is_on_floor():
 		velocity.y += gravedad * delta
 	if Input.is_action_just_pressed("saltar") and is_on_floor():
@@ -50,7 +48,6 @@ func _physics_process(delta: float) -> void:
 	else:
 		sprite.play("quieto")
 
-	# Sonidos de andar, corte al saltar y aterrizaje al caer
 	var en_suelo = is_on_floor()
 
 	if en_suelo and not estaba_en_suelo:
